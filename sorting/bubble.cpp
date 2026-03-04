@@ -7,7 +7,7 @@ void bubble(int data[], int size){
 
     for (int i = 0; i < size; i++) //loop semua data
     {
-        for (int j = 0; j < size-i-1; j++) //loop 2 elemen, dikurangi i karena setiap 1 iterasi loop luar yang kanan sudah fix benar  
+        for (int j = 0; j < size-i-1; j++) //loop 2 elemen, dikurangi i karena setiap 1 iterasi loop luar yang kanan sudah fix benar       
         {
            if(data[j] > data[j+1]){
                 temp = data[j];
